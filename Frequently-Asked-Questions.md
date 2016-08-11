@@ -1,0 +1,54 @@
+## 1.0 How do i change the default mount point prefix?
+
+By default,SiriKali uses a mount point prefix of "~/.SiriKali.tmp".
+
+You can change it to something else by clicking "Menu->Set Mount Point Prefix option"
+and then set a folder you want to be used as a default mount point prefix.
+
+
+## 2.0 How do i set custom mount point path for my volume?
+
+
+Unique custom mount point path can be used through adding a volume to the favorite list and then
+setting custom mount point path in the "mount point path" field.The volume should then be accessed
+through the favorites list.
+
+Favorites list is access through Menu->Favorites.
+
+
+## 3.0 How do i start the application minimized?
+
+
+Start the application with "-e" option. Run "sirikali --help" command from the terminal to get a list of all
+supported options.
+
+## 4.0 What does different key options means in the dialog for creating/unlocking volume?
+
+1. Key. Means the password you enter will be used to create/unlock the volume.
+
+2. KeyFile. Means the contents of a specified file will be used as a password to create/unlock the volume.
+   This option is not very safe as the file contents will most likely be truncated on the first encountered
+   new line character making effective password not as strong as expected. It is advised to use one of the
+   next two options if a key file is to be used.
+
+3. HMAC+KeyFile. Means the effective password will be a combination of key file contents and an empty password.
+   The effective password will be produced with the following formula: 
+   password = hmac_sha256( key file contents,empty password ).
+
+4. Key+KeyFile. Means the effective password will be a combination of key file contents and a password.
+   The effective password will be produced with the following formula: 
+   password = hmac_sha256( key file contents,password ).
+
+5. Internal Wallet. Means the effective password will be retrieved from LXQt internal secure storage system.
+
+6. KDE Wallet. Means the effective password will be retrieved from LXQt secure storage system through KDE's
+   KWallet backend.
+
+7. GNOME Wallet. Means the effective password will be retrieved from LXQt secure storage system through
+   libsecret backend.
+
+## 5.0 what directories does SiriKali check for its backend executables?
+
+Backend executables are searched in the following directories with the first entry searched first and the last 
+entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin/","/bin/","/sbin/".
+

@@ -1,8 +1,8 @@
 ## 1.0 How do i change the default mount point prefix?
 
-By default,SiriKali uses a mount point prefix of "~/.SiriKali.tmp".
+By default,SiriKali uses a mount point prefix of "~/.SiriKali.tmp/".
 
-You can change it to something else by clicking "Menu->Set Mount Point Prefix option"
+You can change it to something else by clicking "Menu->Set Mount Point Prefix" option
 and then set a folder you want to be used as a default mount point prefix.
 
 

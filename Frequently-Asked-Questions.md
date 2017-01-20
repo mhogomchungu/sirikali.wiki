@@ -52,4 +52,8 @@ supported options.
 Backend executables are searched in the following directories with the first entry searched first and the last 
 entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin/","/bin/","/sbin/".
 
-Last Update: Sat Aug 13 11:27:36 EAT 2016
+## 6.0 How do i unlock a volume through a favorite entry without invoking a wallet?
+
+Disable the feature by setting an option through "menu->automount favorites->automount key source->none"
+
+Last Update: Fri Jan 20 12:58:29 EAT 2017

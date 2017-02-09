@@ -50,7 +50,8 @@ supported options.
 ## 5.0 what directories does SiriKali check for its backend executables?
 
 Backend executables are searched in the following directories with the first entry searched first and the last 
-entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin/","/bin/","/sbin/".
+entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin/","/bin/","/sbin/",
+"/opt/local/bin","/opt/local/sbin","/opt/bin","/opt/sbin".
 
 ## 6.0 How do i unlock a volume through a favorite entry without invoking a wallet?
 

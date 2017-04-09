@@ -59,9 +59,9 @@ Disable the feature by setting an option through "menu->automount favorites->aut
 
 ## 7.0 How do i unlock a volume through a favorite entry without invoking a wallet and a mount dialog prompt?
 
-Set your prefered password storage system through "menu->automount favorites->automount key source".
+1. Set your prefered password storage system through "menu->automount favorites->automount key source".
 
-Unset "menu->automount favorites->show mount dialog when auto mounting".
+2. Unset "menu->automount favorites->show mount dialog when auto mounting".
 
  
 Last Update: Sun Apr  9 12:26:27 EAT 2017

@@ -67,7 +67,7 @@ Disable the feature by setting an option through "menu->automount favorites->aut
 
 2. Unset "menu->automount favorites->show mount dialog when auto mounting".
 
-## 8.0 How do i add a key to secured storage system?
+## 8.0 How do i add a key to a secured storage system?
 
 1. Click "menu->key storage" then select your preferred key storage system.
 2. On the dialog window that shows up,click "Add".

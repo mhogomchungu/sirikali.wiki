@@ -40,12 +40,16 @@ supported options.
    password = hmac_sha256( key file contents,password ).
 
 5. "Internal Wallet" entry means the effective password will be retrieved from LXQt internal secure storage system.
+    Section 8.0 has information on how to add passwords to this backend.
 
 6. "KDE Wallet" entry means the effective password will be retrieved from LXQt secure storage system through KDE's
-   KWallet backend.
+   KWallet backend. Section 8.0 has information on how to add passwords to this backend.
 
 7. "GNOME Wallet" entry means the effective password will be retrieved from LXQt secure storage system through
-   libsecret backend.
+   libsecret backend. Section 8.0 has information on how to add passwords to this backend.
+
+8. "OSX keychain" entry means the effective password will be retrieved from LXQt secure storage system through
+   OSX keychain backend. Section 8.0 has information on how to add passwords to this backend.
 
 ## 5.0 what directories does SiriKali check for its backend executables?
 
@@ -57,11 +61,18 @@ entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin
 
 Disable the feature by setting an option through "menu->automount favorites->automount key source->none"
 
-## 7.0 How do i unlock a volume through a favorite entry without invoking a wallet and a mount dialog prompt?
+## 7.0 How do i unlock a volume through a favorite entry using a key in a wallet and without showing mount dialog prompt?
 
-1. Set your prefered password storage system through "menu->automount favorites->automount key source".
+1. Set your preferred password storage system through "menu->automount favorites->automount key source".
 
 2. Unset "menu->automount favorites->show mount dialog when auto mounting".
 
- 
-Last Update: Sun Apr  9 12:26:27 EAT 2017
+## 8.0 How do i add a key to secured storage system?
+
+1. Click "menu->key storage" then select your preferred key storage system.
+2. On the dialog window that shows up,click "Add".
+3. On the dialog window that shows up,add your password in the appropriate fields. "Volume ID" is the full path
+   to the encrypted volume folder. Click the button to the right of the field to invoke file dialog window where
+   you will get the opportunity to browse to where the folder is to select it.
+
+Last Update: Fri Apr 14 18:47:55 EAT 2017

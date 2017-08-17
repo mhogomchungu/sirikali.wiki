@@ -55,7 +55,7 @@ supported options.
 
 Backend executables are searched in the following directories with the first entry searched first and the last 
 entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin/","/bin/","/sbin/",
-"/opt/local/bin","/opt/local/sbin","/opt/bin","/opt/sbin".
+"/opt/local/bin","/opt/local/sbin","/opt/bin","/opt/sbin","~/bin","~/.bin".
 
 ## 6.0 How do i unlock a volume through a favorite entry without invoking a wallet?
 
@@ -75,4 +75,4 @@ Disable the feature by setting an option through "menu->automount favorites->aut
    to the encrypted volume folder. Click the button to the right of the field to invoke file dialog window where
    you will get the opportunity to browse to where the folder is to select it.
 
-Last Update: Fri Apr 14 18:47:55 EAT 2017
+Last Update: Thu Aug 17 23:58:18 EAT 2017

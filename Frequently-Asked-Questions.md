@@ -2,7 +2,7 @@
 
 By default,SiriKali uses a mount point prefix of "~/.SiriKali.tmp/".
 
-You can change it to something else by clicking "Menu->Set Mount Point Prefix" option
+You can change it to something else by clicking "Menu->Settings->Editable Options->Set Mount Point Prefix" option
 and then set a folder you want to be used as a default mount point prefix.
 
 
@@ -18,9 +18,8 @@ Favorites list is access through Menu->Favorites.
 
 ## 3.0 How do i start the application minimized?
 
+Set the option at "Menu->Settings->General Options->Start Minimized".
 
-Start the application with "-e" option. Run "sirikali --help" command from the terminal to get a list of all
-supported options.
 
 ## 4.0 What does different key options means in the dialog for creating/unlocking volume?
 
@@ -59,20 +58,21 @@ entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin
 
 ## 6.0 How do i unlock a volume through a favorite entry without invoking a wallet?
 
-Disable the feature by setting an option through "menu->automount favorites->automount key source->none"
+Disable the feature by setting an option through "Menu->Settings->Manage Keys In Wallets->none"
+
 
 ## 7.0 How do i unlock a volume through a favorite entry using a key in a wallet and without showing mount dialog prompt?
 
-1. Set your preferred password storage system through "menu->automount favorites->automount key source".
+1. Set your preferred password storage system through "Menu->Settings->Manage Keys In Wallets".
 
-2. Unset "menu->automount favorites->show mount dialog when auto mounting".
+2. Unset "Menu->Settings->General Options->Show Mount Dialog When Auto Mounting".
 
 ## 8.0 How do i add a key to a secured storage system?
 
-1. Click "menu->key storage" then select your preferred key storage system.
+1. Click "Menu Settings->Manage Keys In Wallets->Key Storage" then select your preferred key storage system.
 2. On the dialog window that shows up,click "Add".
 3. On the dialog window that shows up,add your password in the appropriate fields. "Volume ID" is the full path
    to the encrypted volume folder. Click the button to the right of the field to invoke file dialog window where
    you will get the opportunity to browse to where the folder is to select it.
 
-Last Update: Thu Aug 17 23:58:18 EAT 2017
+Last Update: Thu Jan  4 08:23:48 EAT 2018

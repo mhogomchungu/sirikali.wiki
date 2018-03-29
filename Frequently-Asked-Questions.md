@@ -75,4 +75,12 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
    to the encrypted volume folder. Click the button to the right of the field to invoke file dialog window where
    you will get the opportunity to browse to where the folder is to select it.
 
-Last Update: Thu Jan  4 08:23:48 EAT 2018
+## 9.0 How do i add options to connect to an ssh server?
+
+    * Select "Favorites" and then select "Manage Favorites".
+    * At the "encrypted folder path" field, type the address to the remote server. The address must start with sshfs,   example: sshfs woof@foo.bar
+    * "SSH_AUTH_SOCK" environmental variables should be added to the "Config File Path" if its necessary.
+    * Mount options should be added in the "Mount Options" field, Example options are idmap=user,StrictHostKeyChecking=no
+    * After doing the above, close the favorites dialog window and then select the entry you just added and try to connect to it.
+
+Last Update: Thu Mar 29 08:35:01 EAT 2018

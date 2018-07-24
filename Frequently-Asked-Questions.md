@@ -78,7 +78,7 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 ## 9.0 How do i add options to connect to an ssh server?
 
 1. Select ```Favorites``` and then select ```Manage Favorites```.
-2. At the ```encrypted folder path``` field, type the address to the remote server. The address must start with ```sshfs ```,   example: ```sshfs woof@foo.bar```
+2. At the ```encrypted folder path``` field, type the address to the remote server. The address must start with ```sshfs ```,   example: ```sshfs woof@foo.bar:/remote/path```
 3. ```SSH_AUTH_SOCK``` environmental variables should be added to the ```Config File Path``` field if its necessary.
 4. Mount options should be added in the ```Mount Options``` field, Example options are ```idmap=user,StrictHostKeyChecking=no```
 5. After doing the above, click ```Add``` to save the options and then click ```Close``` to close the favorites dialog window.

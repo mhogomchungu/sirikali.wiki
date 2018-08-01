@@ -77,12 +77,11 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 
 ## 9.0 How do i add options to connect to an ssh server?
 
-1. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```favorites``` dialog window with special settings for adding an sshfs volume.
+1. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```Favorites``` dialog window with special settings for adding an sshfs volume.
 2. At the ```Remove Ssh Server Address``` field, type the address to the remote server. The address must start with ```sshfs ```,   example: ```sshfs woof@foo.bar:/remote/path```
 3. ```SSH_AUTH_SOCK``` environmental variables should be added to the ```SSH_AUTH_SOCK Socket Path``` field if its necessary.
 4. Mount options should be added in the ```Mount Options``` field, Example option is ```idmap=user```
-5. After doing the above, click ```Add``` to save the options and then click ```Done``` to close the favorites dialog window.
-6. The newly added can be accessed by clicking ```Favorites``` button on the main menu and then click the entry from the drop down menu.
-6. Select ```Favorites``` again and then click the entry you just added and try to connect.
+5. After doing the above, click ```Add``` to save the entry on the favorites list and then click ```Done``` to close the favorites dialog window.
+6. The newly added entry can be accessed by clicking ```Favorites``` button on the main menu and then click the entry from the drop down menu.
 
-Last Update: Thu Mar 29 08:42:14 EAT 2018
+Last Update: Wed Aug  1 20:17:15 EAT 2018

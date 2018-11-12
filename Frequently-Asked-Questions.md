@@ -84,4 +84,8 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 5. After doing the above, click ```Add``` to save the entry on the favorites list and then click ```Done``` to close the favorites dialog window.
 6. The newly added entry can be accessed by clicking ```Favorites``` button on the main menu and then click the entry from the drop down menu.
 
-Last Update: Sun Nov 11 08:11:01 EAT 2018
+## 10.0 How do i see logs of all commands sent to backends
+1. Press "Ctrl+D" key combo when SiriKali main GUI window has focus to show a debug window. 
+2. Use SiriKali normally and observe logs showing up on the debug window.
+
+Last Update: Mon Nov 12 20:01:33 EAT 2018

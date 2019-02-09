@@ -80,7 +80,8 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 1. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```Favorites``` dialog window with special settings for adding an sshfs volume.
 2. At the ```Remove Ssh Server Address``` field, type the address to the remote server. The address must start with ```sshfs ```,   example: ```sshfs woof@foo.bar:/remote/path```
 3. ```SSH_AUTH_SOCK``` environmental variables should be added to the ```SSH_AUTH_SOCK Socket Path``` field if its necessary.
-4. Mount options should be added in the ```Mount Options``` field and example options are ```idmap=user,StrictHostKeyChecking=no,IdentityFile=/home/USER/.ssh/id_rsa```. If the remove server requires a private key, pass it with option ```IdentityFile=XXXX``` where ```XXXX``` is a full path to where the private key is located in your system.
+4. At the ```IdentityFile Path``` field, add a full path to a private keyfile if the server requires it.
+5. Mount options should be added in the ```Mount Options``` field and example options are ```idmap=user,StrictHostKeyChecking=no```. 
 5. After doing the above, click ```Add``` to save the entry on the favorites list and then click ```Done``` to close the favorites dialog window.
 6. The newly added entry can be accessed by clicking ```Favorites``` button on the main menu and then click the entry from the drop down menu.
 

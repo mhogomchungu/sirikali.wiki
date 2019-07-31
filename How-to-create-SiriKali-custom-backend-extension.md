@@ -1,6 +1,6 @@
 
 An extension template looks like below
-`
+```
 {
         "autoMountsOnVolumeCreation": false,
         "configFileArgument": "--config",
@@ -27,4 +27,4 @@ An extension template looks like below
         "wrongPasswordErrorCode": "",
         "wrongPasswordText": ""
 }
-`
+```

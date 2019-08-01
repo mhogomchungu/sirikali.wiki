@@ -78,7 +78,7 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 ## 9.0 How do i add options to connect to an ssh server?
 
 1. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```Favorites``` dialog window with special settings for adding an sshfs volume.
-2. At the ```Remote Ssh Server Address``` field, type the address to the remote server. The address must start with ```sshfs ```,   example: ```sshfs woof@foo.bar:/remote/path```
+2. At the ```Remote Ssh Server Address``` field, type the address to the remote server. Example: ```woof@example.com:/remote/path```
 3. ```SSH_AUTH_SOCK``` environmental variables should be added to the ```SSH_AUTH_SOCK Socket Path``` field if its necessary.
 4. At the ```IdentityFile Path``` field, add a full path to an ssh identity file(private key) for RSA or
      DSA authentication if the server requires it.

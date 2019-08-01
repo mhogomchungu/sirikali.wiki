@@ -38,9 +38,14 @@ The extension file name must have ```.json``` extension.
 
 Explanation for each option is below:
 
-names
-- This option is required and 
-fuseNames
+- names
+  This option is required to contain at least one entry in the array. The first entry should be the primary name of
+  the backend and ideally, should be the same as the name of the backend configuration file.
 
-fileExtensions
-- If the extension deals with files, then this option should be used to specify file extensions the backend can handle.
+- fuseNames
+  This option is required to contain at least one entry in the array. The array should contain a backend file system
+  as it shows up in the file system entry in "/proc/self/mountinfo".
+
+- fileExtensions
+  If the extension deals with files, then this option should be used to specify file extensions the backend can
+  handle.

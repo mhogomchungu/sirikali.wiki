@@ -1,7 +1,7 @@
 
-This page show a list custom backends and the contents of their confuguration files.
+This page show a list custom backends and the contents of their configuration files.
 
-1. archivemount(https://linux.die.net/man/1/archivemount)
+1. archivemount (https://linux.die.net/man/1/archivemount)
 
 
 Config file contents for "archivemount" backend that supports ".tar.xz" and ".tar.bz2" archives.

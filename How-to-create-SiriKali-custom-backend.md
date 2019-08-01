@@ -54,7 +54,7 @@ Explanation for each option is below:
 
 - configFileArgument. This option tells SiriKali what string to use when setting a CLI argument for a custom path to a configuration file.
 
-- passwordFormat. When creating a volume, some backends wants a password to be entered once and others want it to be entered multiple times. This option can be used to tell SiriKali how many times the password should be entered. The password is to be entered twice, the option should be set to ```%{password}\n%{password}```.
+- passwordFormat. When creating a volume, some backends wants a password to be entered once and others want it to be entered multiple times. This option can be used to tell SiriKali how many times the password should be entered. If the password is to be entered twice, the option should be set to ```%{password}\n%{password}```.
 
 - requiresAPassword. Some backends require a password and some do not. Set this option to "true" if a backend requires a password to prevent SiriKali from hanging due to a backend waiting for a password that will never arrive.
 

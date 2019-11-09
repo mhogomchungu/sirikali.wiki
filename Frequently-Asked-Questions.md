@@ -76,6 +76,8 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
    you will get the opportunity to browse to where the folder is to select it.
 
 ## 9.0 How do i add options to connect to an ssh server?
+SiriKali on both Windows and Linux support connecting to ssh servers using sshfs using password authentication,
+public key authentication(see step 4 below) and ssh key agents(like Keypass 2,see step 5 below).
 
 1. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```Favorites``` dialog window with special settings for adding an sshfs volume.
 2. At the ```Remote Ssh Server Address``` field, type the address to the remote server. Example: ```woof@example.com:/remote/path```

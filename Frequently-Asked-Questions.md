@@ -78,13 +78,13 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 ## 9.0 How do i add options to connect to an ssh server?
 SiriKali on both Windows and Linux support connecting to ssh servers using sshfs using:
 
-A. SiriKali works with password authentication.
-B. SiriKali works with key agents and is tested with KeePass 2 on Windows(See step 3 below).
-C. SiriKali works with public/private key authentication if the private key is not password protected(See step 4 below).
-D. A password protected public/private key should first be loaded to a key agent and then configure SiriKali to
+1. SiriKali works with password authentication.
+2. SiriKali works with key agents and is tested with KeePass 2 on Windows(See step 3 below).
+3. SiriKali works with public/private key authentication if the private key is not password protected(See step 4 below).
+4. A password protected public/private key should first be loaded to a key agent and then configure SiriKali to
 work with a key agent to connect to the ssh server.
 
-Below are steps to configure SiriKali to connect to ssh server
+Below are steps to configure SiriKali to connect to ssh server:
 
 1. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```Favorites``` dialog window with special settings for adding an sshfs volume.
 2. At the ```Remote Ssh Server Address``` field, type the address to the remote server. Example: ```woof@example.com:/remote/path```

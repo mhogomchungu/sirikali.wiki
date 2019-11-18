@@ -79,7 +79,7 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 SiriKali on both Windows and Linux support connecting to ssh servers using sshfs using:
 
 1. Password authentication.
-2. Key agents and is tested with KeePass 2 on Windows(See step 3 below).
+2. Key agents and is tested with KeePass 2 on Windows. On windows, first configure the key agent to create a cygwin socket file and then set the path to the socket file in step 3 below.
 3. Public key authentication if the private key is not password protected(See step 4 below).
 4. A password protected private key when doing public key authentication should first be loaded to a key agent and then configure SiriKali to work with a key agent to connect to the ssh server.
 

@@ -79,20 +79,20 @@ Disable the feature by setting an option through "Menu->Settings->Manage Keys In
 SiriKali on both Windows and Linux support connecting to ssh servers using sshfs using:
 
 1. Password authentication.
-2. Key agents and is tested with KeePass 2 on Windows. On windows, first configure the key agent to create a cygwin socket file and then set the path to the socket file in step 8 below.
-3. Public key authentication if the private key is not password protected(See step 9 below).
+2. Key agents and is tested with KeePass 2 on Windows. On windows, first configure the key agent to create a cygwin socket file and then set the path to the socket file in step 7 below.
+3. Public key authentication if the private key is not password protected(See step 8 below).
 4. A password protected private key when doing public key authentication should first be loaded to a key agent and then configure SiriKali to work with a key agent to connect to the ssh server.
 
 Below are steps to configure SiriKali to connect to ssh server:
 
-6. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```Favorites``` dialog window with special settings for adding an sshfs volume.
-7. At the ```Remote Ssh Server Address``` field, type the address to the remote server. Example: ```woof@example.com:/remote/path```
-8. ```SSH_AUTH_SOCK``` environmental variables should be added to the ```SSH_AUTH_SOCK Socket Path``` field if its necessary.
-9. At the ```IdentityFile Path``` field, add a full path to an ssh identity file(private key) for RSA or
+5. Click ```Creave Volume``` menu and then select ```Sshfs``` to open up ```Favorites``` dialog window with special settings for adding an sshfs volume.
+6. At the ```Remote Ssh Server Address``` field, type the address to the remote server. Example: ```woof@example.com:/remote/path```
+7. ```SSH_AUTH_SOCK``` environmental variables should be added to the ```SSH_AUTH_SOCK Socket Path``` field if its necessary.
+8. At the ```IdentityFile Path``` field, add a full path to an ssh identity file(private key) for RSA or
      DSA authentication if the server requires it.
-10. Mount options should be added in the ```Mount Options``` field and example options are ```idmap=user,StrictHostKeyChecking=no```. 
-11. After doing the above, click ```Add``` to save the entry on the favorites list and then click ```Done``` to close the favorites dialog window.
-12. The newly added entry can be accessed by clicking ```Favorites``` button on the main menu and then click the entry from the drop down menu.
+9. Mount options should be added in the ```Mount Options``` field and example options are ```idmap=user,StrictHostKeyChecking=no```. 
+10. After doing the above, click ```Add``` to save the entry on the favorites list and then click ```Done``` to close the favorites dialog window.
+11. The newly added entry can be accessed by clicking ```Favorites``` button on the main menu and then click the entry from the drop down menu.
 
 ## 10.0 How do i see logs of all commands sent to backends?
 1. Press "Ctrl+D" key combo when SiriKali main GUI window has focus to show a debug window. 

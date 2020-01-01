@@ -100,6 +100,6 @@ Below are steps to configure SiriKali to connect to ssh server:
 
 ## 11.0 How to tell SiriKali what backend to use if a custom config file has a name SiriKali does not recognize?
 
-Prefix the path you give to SiriKali with [[[[XYZ]]]] where "XYZ" is the name of the backend. For example, if you want a CryFS volume to have a custom config file that is named "woof.bar" and it is located at "/abc/def", then give SiriKali the path to the config that looks like: [[[[cryfs]]]]/abc/def/woof.bar".
+Prefix the path you give to SiriKali with ```[[[XYZ]]]``` where "XYZ" is the name of the backend. For example, if you want a CryFS volume to have a custom config file that is named "woof.bar" and it is located at "/abc/def", then give SiriKali the path to the config that looks like: ```[[[cryfs]]]```/abc/def/woof.bar".
 
 Last Update: Wed 01 Jan 2020 02:06:10 PM EAT

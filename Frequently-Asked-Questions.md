@@ -58,21 +58,20 @@ entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin
 
 ## 6.0 How do i unlock a volume through a favorite entry without invoking a wallet?
 
-Disable the feature by setting an option through "Menu->Settings->Manage Keys In Wallets->none"
+Disable the feature by setting an option through "Favorites->Manage Favorites->Manage Keys In Wallets->none"
 
 
 ## 7.0 How do i unlock a volume through a favorite entry using a key in a wallet and without showing mount dialog prompt?
 
-1. Set your preferred password storage system through "Menu->Settings->Manage Keys In Wallets".
+1. Set your preferred password storage system through "Favorites->Manage Favorites->Manage Keys In Wallets".
 
 2. Unset "Menu->Settings->General Options->Show Mount Dialog When Auto Mounting".
 
 ## 8.0 How do i add a key to a secured storage system?
 
-1. Click "Menu Settings->Manage Keys In Wallets->Key Storage" then select your preferred key storage system.
-2. On the dialog window that shows up,click "Add".
-3. On the dialog window that shows up,add your password in the appropriate fields. "Volume ID" is the full path
-   to the encrypted volume folder. Click the button to the right of the field to invoke file dialog window where
+1. Click "Favorites->Manage Favorites->Manage Keys In Wallets".
+2. Select your preferred key storage system in the "Set Default Wallet" section.
+3. Enter the full path to the volume folder and password and then click "Add Volume To Selected Wallet". Click the button to the right of the volume path field to invoke file dialog window where
    you will get the opportunity to browse to where the folder is to select it.
 
 ## 9.0 How do i add options to connect to an ssh server?
